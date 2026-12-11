@@ -1,0 +1,17 @@
+{
+ "name": "عصائر نبض الطبيعة",
+ "short_name": "نبض الطبيعة",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#072e13",
+ "theme_color": "#0d4d1f",
+ "dir": "rtl",
+ "lang": "ar",
+ "icons": [
+  {
+   "src": "assets/logo.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

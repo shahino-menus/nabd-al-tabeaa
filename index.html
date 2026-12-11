@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عصائر نبض الطبيعة | NABD AL-TABEAA</title>
+<meta name="description" content="منيو عصائر نبض الطبيعة — اختياركم الأفضل للعصائر الطبيعية. حي الفهد - شارع الحسن بن علي بن أبي طالب - خلف فندق بارك إن. اطلب عبر واتساب 0554812523">
+<meta name="theme-color" content="#0d4d1f">
+<link rel="manifest" href="manifest.json?v=1">
+<link rel="icon" href="assets/logo.svg?v=1">
+<link rel="apple-touch-icon" href="assets/logo.svg?v=1">
+<style>
+:root{--navy:#0d4d1f;--navy2:#176b2d;--navy3:#072e13;--gold:#b7d929;--gold2:#eef7c8;--orange:#c1272d;--red:#c1272d;--cream:#f6fbef;--muted:#cfe3c0;--card:rgba(255,255,255,.08);--line:rgba(183,217,41,.45)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(180deg,var(--navy2),var(--navy) 30%,var(--navy3));color:var(--cream);min-height:100vh;padding-bottom:74px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:980px;margin:0 auto;padding:0 14px 90px}
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:24px 4px 8px}
+.logo{width:min(210px,56vw);height:min(210px,56vw);border-radius:50%;object-fit:cover;display:block;border:5px solid #b7d929;box-shadow:0 0 0 7px rgba(183,217,41,.18),0 16px 30px rgba(0,0,0,.45)}
+.rest-name{font-size:36px;font-weight:900;color:#eef7c8;margin-top:16px;letter-spacing:.5px}
+.rest-en{font-size:15px;font-weight:800;color:#cfe3c0;letter-spacing:4px;margin-top:2px;direction:ltr}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.branch{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:21px;font-weight:800;color:var(--gold2);letter-spacing:.3px}
+.branch::before,.branch::after{content:"";width:34px;height:2px;background:linear-gradient(90deg,transparent,var(--red));border-radius:2px}
+.branch::after{background:linear-gradient(90deg,var(--red),transparent)}
+.slogan{font-size:14.5px;color:var(--muted);margin:7px 0 10px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin-bottom:10px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:12.5px;color:var(--cream);background:rgba(0,0,0,.18)}
+.cta{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-bottom:10px}
+.btn{border:none;cursor:pointer;border-radius:999px;padding:10px 18px;font-size:14px;font-weight:700;font-family:inherit}
+.btn-gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#3a2703}
+.btn-ghost{background:transparent;border:1.5px solid var(--gold);color:var(--gold2)}
+.food{grid-column:1/-1;width:100%;height:auto;border-radius:16px;border:2px solid var(--line);display:block}
+.searchbar{position:sticky;top:0;z-index:30;background:rgba(7,46,19,.96);padding:10px 0 8px;margin-top:10px}
+.searchbar input{width:100%;padding:12px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:#123;font-size:15px;font-family:inherit;outline:none}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 4px;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.catbtn{flex:0 0 auto;border:1.5px solid var(--line);background:rgba(0,0,0,.2);color:var(--cream);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit}
+.catbtn.active{background:var(--gold);color:#3a2703;border-color:var(--gold)}
+section{margin-top:26px;scroll-margin-top:130px}
+.sec-title{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.sec-title h2{font-size:21px;color:var(--gold2);background:rgba(0,0,0,.22);border:1px solid var(--line);border-radius:999px;padding:6px 18px;white-space:nowrap}
+.sec-title .rule{flex:1;height:2px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:2px}
+.sec-note{color:var(--muted);font-size:13px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:13px;display:flex;align-items:center;gap:12px;box-shadow:0 6px 16px rgba(0,0,0,.22)}
+.card-text{flex:1;min-width:0}
+.card-imgwrap{width:78px;height:78px;flex:0 0 auto;border-radius:14px;border:1.5px solid var(--line);background:rgba(0,0,0,.22);display:flex;align-items:center;justify-content:center;font-size:30px;overflow:hidden;position:relative}
+.card-imgwrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.admin-imgprev{width:92px;height:92px;border-radius:14px;border:1.5px solid var(--line);object-fit:cover;display:none;background:rgba(0,0,0,.2)}
+.admin-thumb{width:44px;height:44px;border-radius:10px;object-fit:cover;border:1px solid var(--line);vertical-align:middle;margin-inline-end:8px}
+.card h3{font-size:16px;color:#fff}
+.card p{font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:3px}
+.card-actions{display:flex;flex-direction:column;align-items:stretch;gap:7px;min-width:112px}
+.meta{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-top:6px}
+.pill{border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700}
+.pill-price{background:var(--orange);color:#fff}
+.pill-cal{border:1px solid var(--line);color:var(--muted)}
+.addrow{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.addbtn{background:linear-gradient(180deg,#c93a3a,var(--red));color:#fff;border:none;border-radius:999px;padding:9px 16px;font-weight:800;font-size:14px;cursor:pointer;font-family:inherit;white-space:nowrap}
+.qty{display:flex;align-items:center;gap:8px;justify-content:center}
+.qty button{width:32px;height:32px;border-radius:50%;border:1.5px solid var(--gold);background:transparent;color:var(--gold2);font-size:18px;cursor:pointer}
+.qty b{min-width:18px;text-align:center}
+.price-line{font-weight:900;color:#fff;font-size:16px;text-align:center}
+.sauce-note{color:var(--muted);font-size:11.5px;text-align:center}
+.allergens{display:flex;flex-wrap:wrap;gap:8px}
+.allergens span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--muted)}
+footer{margin-top:40px;text-align:center;color:var(--muted);font-size:13.5px;line-height:2}
+footer .phone{font-size:20px;color:var(--gold2);font-weight:800;direction:ltr;display:inline-block}
+.wave{display:block;width:100%;height:34px;margin-top:18px}
+.cartbar{position:fixed;bottom:78px;left:50%;transform:translateX(-50%);width:min(94vw,560px);z-index:50}
+.cartbar button{width:100%;padding:15px;border:none;border-radius:16px;background:linear-gradient(180deg,#c93a3a,var(--red));color:#fff;font-size:16px;font-weight:800;cursor:pointer;font-family:inherit;box-shadow:0 10px 26px rgba(0,0,0,.5)}
+.bottom-actions{position:fixed;bottom:0;inset-inline:0;z-index:55;background:rgba(7,46,19,.97);border-top:1px solid var(--line);padding:9px 12px calc(9px + env(safe-area-inset-bottom));display:flex;gap:9px;justify-content:center}
+.bottom-actions a{flex:1;max-width:270px;text-align:center;border-radius:999px;padding:12px 10px;font-weight:900;font-size:15px}
+.bottom-wa{background:#0a7a3d;color:#fff}
+.bottom-call{background:transparent;color:var(--gold2);border:1.5px solid var(--gold)}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:60;display:none;align-items:flex-end;justify-content:center}
+.overlay.open{display:flex}
+.sheet{background:#2c3016;width:min(96vw,620px);max-height:88vh;overflow:auto;border-radius:20px 20px 0 0;border:1.5px solid var(--line);border-bottom:none;padding:18px}
+.sheet h2{color:var(--gold2);font-size:20px;margin-bottom:12px}
+.citem{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed rgba(245,168,0,.35);font-size:14px}
+.citem .sub{color:var(--muted);font-size:12.5px}
+.totals{display:flex;justify-content:space-between;font-size:16px;font-weight:800;color:var(--gold2);padding:12px 0}
+.form{display:grid;gap:10px;margin-top:6px}
+.form input,.form textarea,.form select{width:100%;padding:11px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:#123;font-size:14.5px;font-family:inherit}
+.flabel{display:block;font-size:13px;font-weight:800;color:var(--gold2)}
+.delivery-note{background:rgba(245,168,0,.16);border:1px solid var(--line);color:var(--gold2);border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:800;line-height:1.7}
+.radio{display:flex;gap:8px}
+.radio label{flex:1;text-align:center;border:1.5px solid var(--line);border-radius:12px;padding:10px;cursor:pointer;font-size:14px}
+.radio input{display:none}
+.radio label.sel{background:var(--gold);color:#3a2703;font-weight:800}
+.sauces{display:grid;gap:8px;margin:10px 0}
+.sauces button{padding:12px;border-radius:12px;border:1.5px solid var(--line);background:rgba(0,0,0,.2);color:var(--cream);font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+.sauces button.sel{background:var(--gold);color:#3a2703}
+.closebtn{background:transparent;border:1.5px solid var(--line);color:var(--cream);border-radius:999px;padding:9px 18px;cursor:pointer;font-family:inherit;font-weight:700}
+.empty{text-align:center;color:var(--muted);padding:22px 0;font-size:14.5px}
+.toast{position:fixed;bottom:84px;left:50%;transform:translateX(-50%);background:#fff;color:#123;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:700;z-index:70;display:none;box-shadow:0 8px 22px rgba(0,0,0,.4)}
+.noresult{text-align:center;color:var(--muted);padding:30px 0;display:none}
+.adminlink{margin-top:10px;background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 16px;font-family:inherit;font-size:13px;cursor:pointer}
+.admin-note{color:var(--muted);font-size:13px;line-height:1.8;margin-bottom:12px}
+.admin-grid{display:grid;gap:10px}
+.admin-row{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;background:rgba(0,0,0,.18);border:1px solid var(--line);border-radius:12px;padding:10px}
+.admin-row b{color:#fff}.admin-row small{display:block;color:var(--muted);margin-top:3px}
+.admin-actions{display:flex;gap:6px;flex-wrap:wrap}
+.admin-actions button{border:1px solid var(--line);background:transparent;color:var(--cream);border-radius:999px;padding:7px 12px;font-family:inherit;cursor:pointer;font-weight:700}
+.admin-actions .danger{border-color:#ff8a8a;color:#ffd7d7}
+.admin-form{display:grid;gap:9px;margin:12px 0}
+.admin-form input,.admin-form textarea,.admin-form select{width:100%;padding:11px 13px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:#123;font-size:14.5px;font-family:inherit}
+.admin-check{display:flex;gap:8px;align-items:center;color:var(--cream);font-size:14px}
+.admin-check input{width:auto}
+.admin-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.admin-tools button,.admin-tools label{border:1.5px solid var(--gold);background:transparent;color:var(--gold2);border-radius:999px;padding:9px 16px;font-family:inherit;font-weight:800;cursor:pointer;font-size:14px}
+.version{font-size:12px;color:var(--muted);opacity:.85}
+.offers-sec{margin:14px 0 4px}.offers-grid{display:grid;gap:12px}.offer-card{display:grid;grid-template-columns:132px 1fr;gap:12px;background:rgba(255,255,255,.06);border:1px solid rgba(245,168,0,.35);border-radius:18px;padding:10px;align-items:center}.offer-img{width:132px;height:190px;object-fit:cover;border-radius:14px;background:#07182e}.offer-card h3{color:var(--gold2);font-size:20px;margin:0 0 6px}.offer-card p{color:#dbe7f5;line-height:1.7;margin:0 0 8px}.offer-price{font-weight:900;color:#fff;font-size:18px}.offer-actions{margin-top:10px}.offer-admin{border:1px solid rgba(245,168,0,.35);border-radius:16px;padding:12px;margin-bottom:14px;background:rgba(255,255,255,.04)}.offer-admin h3{color:var(--gold2);margin:0 0 10px}.offer-row{display:flex;gap:10px;align-items:center;justify-content:space-between;border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:8px;margin-top:8px}.offer-thumb{width:54px;height:54px;object-fit:cover;border-radius:10px}@media(max-width:560px){.offer-card{grid-template-columns:112px 1fr}.offer-img{width:112px;height:164px}}
+</style>
+<style>body,button,input,textarea,select,h1,h2,h3,h4,p,a,span,div{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Arabic","Geeza Pro",Tahoma,Arial,sans-serif!important}html,body{overflow-x:hidden!important;max-width:100%!important}body{padding-bottom:92px!important}.cats{flex-wrap:wrap!important;overflow:visible!important;justify-content:center!important}.grid{grid-template-columns:1fr!important}.card{display:block!important}.card img,.thumb{width:auto!important;max-width:100%!important;height:auto!important;max-height:320px!important;object-fit:contain!important;display:block!important;margin:0 auto 10px!important}.overlay{z-index:90!important}.sheet{padding-bottom:110px!important}#sendOrder{position:fixed!important;left:50%!important;transform:translateX(-50%)!important;bottom:12px!important;width:min(92vw,560px)!important;z-index:95!important;min-height:54px!important}.appbar{position:fixed;bottom:0;right:0;left:0;z-index:70;background:rgba(6,24,46,.97);display:flex;justify-content:space-around;padding:8px 4px calc(8px + env(safe-area-inset-bottom));border-top:1px solid rgba(245,197,24,.35)}.appbar a,.appbar button{color:#fff;text-decoration:none;font-weight:800;font-size:12.5px;background:none;border:none;font-family:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}.appbar .ic{font-size:20px;line-height:1}.appbar .on{color:#f5c518}</style><style>.appbar{background:#072e13!important;border-top:1px solid #b7d929!important}.appbar .on{color:#eef7c8!important}.card img,.thumb{max-height:210px!important}</style><style>html,body{background:var(--navy3)!important}</style><style>
+/* === NABD AL-TABEAA showcase layout, NABD AL-TABEAA identity === */
+.site-header{position:fixed;top:0;right:0;left:0;z-index:80;transition:background .3s,box-shadow .3s}
+.site-header .hwrap{max-width:980px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.site-header .brand{display:flex;align-items:center;gap:10px;color:#eef7c8}
+.site-header .brand img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #b7d929}
+.site-header .brand b{font-size:19px;font-weight:900}
+.site-header .brand small{display:block;font-size:10px;letter-spacing:3px;color:#cfe3c0;font-weight:800}
+.main-nav{display:flex;gap:4px}
+.main-nav a{color:#f6fbef;font-weight:700;font-size:15px;padding:8px 10px;border-bottom:2px solid transparent;text-decoration:none}
+.main-nav a:hover{color:#fff}
+.main-nav a.active{color:#fff;border-bottom-color:#b7d929}
+.nav-toggle{display:none;background:transparent;border:1.5px solid #b7d929;color:#eef7c8;border-radius:10px;width:42px;height:42px;font-size:20px;cursor:pointer}
+.site-header.scrolled{background:rgba(7,46,19,.97);box-shadow:0 4px 18px rgba(0,0,0,.35);border-bottom:1px solid rgba(183,217,41,.35)}
+.mobile-nav{position:fixed;inset:0;z-index:85;background:rgba(7,46,19,.98);display:none;flex-direction:column;align-items:center;justify-content:center;gap:26px}
+.mobile-nav.open{display:flex}
+.mobile-nav a{color:#eef7c8;font-size:24px;font-weight:900;text-decoration:none}
+.mobile-nav .mn-close{position:absolute;top:18px;inset-inline-end:18px;background:transparent;border:1.5px solid #b7d929;color:#eef7c8;border-radius:50%;width:44px;height:44px;font-size:20px;cursor:pointer}
+@media(max-width:720px){.main-nav{display:none}.nav-toggle{display:block}}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:110px 16px 48px;position:relative;overflow:hidden;background:radial-gradient(900px 480px at 50% -10%,rgba(183,217,41,.16),transparent 60%),radial-gradient(700px 420px at 85% 110%,rgba(193,39,45,.28),transparent 60%),linear-gradient(180deg,#176b2d,#0d4d1f 45%,#072e13)}
+.hero-wm{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:min(560px,110vw);height:auto;opacity:.07;pointer-events:none;border-radius:50%}
+.hero-logo{width:min(210px,56vw);height:min(210px,56vw);border-radius:50%;object-fit:cover;display:block;border:5px solid #b7d929;box-shadow:0 0 0 7px rgba(183,217,41,.18),0 16px 30px rgba(0,0,0,.45);position:relative}
+.hero-badge{display:inline-block;margin-top:20px;font-size:13px;font-weight:800;color:#3a2703;background:linear-gradient(180deg,#eef7c8,#b7d929);border-radius:999px;padding:6px 16px;position:relative}
+.hero h1{font-size:clamp(34px,8vw,58px);font-weight:900;color:#eef7c8;line-height:1.25;margin-top:16px;position:relative}
+.hero h1 span{color:#b7d929}
+.hero-sub{font-size:16px;color:#cfe3c0;max-width:560px;line-height:1.9;margin-top:12px;position:relative}
+.hero-actions{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:22px;position:relative}
+.hero-actions .btn{border-radius:10px;padding:13px 26px;font-size:16px}
+.hero-link{color:#eef7c8;font-weight:800;font-size:16px;text-decoration:none}
+.hero-phone{margin-top:18px;color:#cfe3c0;font-size:15px;font-weight:700;position:relative}
+.hero-phone a{color:#eef7c8;direction:ltr;font-weight:900}
+.hero-branch{margin-top:6px;color:#cfe3c0;font-size:14px;font-weight:700;position:relative}
+.inner{max-width:980px;margin:0 auto;padding:0 14px}
+.menu-preview,.menu-sec,.branches-sec,.gallery-sec,.about-sec{margin-top:0}
+#menuSec,#about,#branches,#contact,#menuPreview{scroll-margin-top:70px}
+.menu-preview{background:#fff;color:#0d4d1f;padding:56px 0 48px}
+.menu-preview .sec-h{font-size:30px;font-weight:900;color:#0d4d1f;text-align:center}
+.menu-preview .pv-sub{text-align:center;color:#4d7a52;margin:8px 0 22px;font-size:15px}
+.pv-track{display:flex;gap:14px;overflow-x:auto;padding:6px 14px 16px;scroll-snap-type:x mandatory}
+.pv-track::-webkit-scrollbar{display:none}
+.pv-card{flex:0 0 200px;scroll-snap-align:start;background:linear-gradient(180deg,#eef7c8,#b7d929);border-radius:18px;padding:18px 14px;text-align:center;box-shadow:0 8px 18px rgba(13,77,31,.14);display:flex;flex-direction:column;gap:8px;align-items:center}
+.pv-card .pv-cat{font-size:12px;font-weight:800;color:#3f6b12}
+.pv-card h3{font-size:17px;font-weight:900;color:#0d4d1f;line-height:1.5}
+.pv-card .pv-price{font-size:18px;font-weight:900;color:#c1272d}
+.pv-card .addbtn{width:100%}
+.pv-more{display:block;width:max-content;margin:8px auto 0}
+.menu-sec{background:#fdfdf8;color:#0d4d1f;padding:40px 0 60px}
+.menu-sec .searchbar{position:sticky;top:64px;z-index:30;background:#fdfdf8;border-bottom:1px solid #dcecc0}
+.menu-sec .catbtn{background:#fff;border-color:#b7d929;color:#0d4d1f}
+.menu-sec .catbtn.active{background:#b7d929;color:#3a2703}
+.menu-sec section{scroll-margin-top:170px}
+.menu-sec .sec-title h2{background:#fff;color:#0d4d1f;border-color:#b7d929}
+.menu-sec .card{background:#fff;border:1.5px solid #d8e8c4;box-shadow:0 4px 12px rgba(13,77,31,.06)}
+.menu-sec .card h3{color:#0d4d1f}
+.menu-sec .card p{color:#3d6b45}
+.menu-sec .card .pill-cal{color:#3d6b45;border-color:#b7d929}
+.menu-sec .card .price-line{color:#c1272d}
+.menu-sec .card .qty button{border-color:#b7d929;color:#3a2703}
+.menu-sec .card .qty b{color:#0d4d1f}
+.menu-sec .card .sauce-note{color:#5d8a2a}
+.menu-sec .sec-note{color:#3d6b45}
+.menu-sec .noresult{color:#3d6b45}
+.menu-sec .offer-card{background:#fff;border:1px solid #b7d929}
+.menu-sec .offer-card h3{color:#0d4d1f}
+.menu-sec .offer-card p{color:#3d6b45}
+.menu-sec .offer-card .offer-price{color:#c1272d}
+.menu-sec .offers-sec{margin:0 0 4px}
+.dark-band{background:#072e13;text-align:center;padding:44px 16px;position:relative;overflow:hidden}
+.dark-band .wm{font-size:clamp(48px,14vw,150px);font-weight:900;letter-spacing:6px;color:rgba(183,217,41,.07);line-height:1;direction:ltr;white-space:nowrap}
+.dark-band p{color:#b7d929;font-weight:800;font-size:17px;margin-top:-8px;position:relative}
+.branches-sec{background:#0d4d1f;padding:52px 0}
+.branches-sec h2,.gallery-sec h2,.about-sec h2{font-size:28px;font-weight:900;color:#eef7c8;text-align:center;margin-bottom:8px}
+.branches-sec .br-sub,.gallery-sec .gal-sub,.about-sec p{text-align:center;color:#cfe3c0;line-height:1.9;max-width:640px;margin:0 auto}
+.branch-card{max-width:560px;margin:24px auto 0;background:rgba(255,255,255,.06);border:1.5px solid rgba(183,217,41,.45);border-radius:18px;padding:22px;text-align:center;color:#f6fbef}
+.branch-card h3{font-size:21px;color:#eef7c8;margin-bottom:6px}
+.branch-card p{color:#cfe3c0;line-height:1.9}
+.branch-card .bc-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.branch-card .bc-btns .btn{border-radius:10px}
+.gallery-sec{background:#072e13;padding:52px 0}
+.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+@media(max-width:640px){.gal-grid{grid-template-columns:repeat(2,1fr)}}
+.gal-tile{border-radius:16px;overflow:hidden;background:linear-gradient(160deg,#176b2d,#072e13);border:1.5px solid rgba(183,217,41,.4);min-height:150px;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;position:relative;text-align:right}
+.gal-tile img.tile-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gal-tile.hasimg::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.65))}
+.gal-tile .gt-body{position:relative}
+.gal-tile h3{font-size:15px;color:#fff;line-height:1.5}
+.gal-tile .gt-price{font-weight:900;color:#eef7c8}
+.gal-tile .addbtn{margin-top:8px;width:100%;padding:8px}
+.about-sec{background:#0d4d1f;padding:52px 0}
+.about-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+.about-chips span{border:1px solid rgba(183,217,41,.45);border-radius:999px;padding:6px 14px;font-size:13.5px;color:#f6fbef;background:rgba(0,0,0,.18)}
+.site-footer{background:#072e13;border-top:1px solid rgba(183,217,41,.35);padding:44px 0 56px;text-align:center;color:#cfe3c0}
+.site-footer .f-logo{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #b7d929;display:block;margin:0 auto 12px}
+.site-footer h2{color:#eef7c8;font-size:26px;font-weight:900}
+.site-footer .f-en{letter-spacing:4px;color:#cfe3c0;font-weight:800;font-size:13px;direction:ltr}
+.site-footer nav{display:flex;gap:4px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+.site-footer nav a{color:#f6fbef;font-weight:700;padding:6px 10px;text-decoration:none}
+.site-footer .phone{font-size:20px;color:#eef7c8;font-weight:900;direction:ltr}
+.site-footer .f-note{line-height:2;font-size:13.5px}
+.site-footer .f-btns{margin-top:14px;display:flex;gap:9px;justify-content:center;flex-wrap:wrap}
+.site-footer .f-btns .btn{border-radius:10px}
+
+</style></head>
+<body id="top">
+<header class="site-header" id="siteHeader">
+  <div class="hwrap">
+    <a class="brand" href="#top"><img src="assets/logo.svg?v=1" alt="شعار نبض الطبيعة"><span><b>عصائر نبض الطبيعة</b><small>NABD AL-TABEAA</small></span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#top" class="active">الرئيسية</a>
+      <a href="#menuSec">القائمة</a>
+      <a href="#about">من نحن</a>
+      <a href="#branches">موقعنا</a>
+      <a href="#contact">اتصل بنا</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="القائمة">☰</button>
+  </div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <button class="mn-close" id="mobileNavClose" aria-label="إغلاق">✕</button>
+  <a href="#top">الرئيسية</a>
+  <a href="#menuSec">القائمة</a>
+  <a href="#about">من نحن</a>
+  <a href="#branches">موقعنا</a>
+  <a href="#contact">اتصل بنا</a>
+</div>
+
+<section class="hero">
+  <img class="hero-wm" src="assets/logo.svg?v=1" alt="" aria-hidden="true">
+  <img class="hero-logo" src="assets/logo.svg?v=1" alt="شعار نبض الطبيعة">
+  <h1 class="sr-only">عصائر نبض الطبيعة — اختياركم الأفضل للعصائر الطبيعية</h1>
+  <span class="hero-badge">عصائر طبيعية • تم الافتتاح 🎉</span>
+  <h1>عصائر نبض الطبيعة<br><span>اختياركم الأفضل للعصائر الطبيعية</span></h1>
+  <p class="hero-sub">بمناسبة الافتتاح: كوب كاش &amp; كوب ببلاش 🥤 — عصائر وخلطات طبيعية طازجة، واستعداد تام للحفلات والمناسبات. اختر من المنيو واطلب عبر واتساب.</p>
+  <div class="hero-actions">
+    <a class="btn btn-gold" href="#menuSec">تفقد القائمة</a>
+    <a class="hero-link" href="#about">من نحن ←</a>
+    <button class="btn btn-ghost" id="installBtn" style="display:none">تثبيت التطبيق</button>
+  </div>
+  <div class="hero-phone">للطلب والاستفسار: <a href="tel:+966554812523">0554 812 523</a></div>
+  <div class="hero-branch">📍 حي الفهد - شارع الحسن بن علي بن أبي طالب - خلف فندق بارك إن</div>
+</section>
+
+<section class="menu-preview" id="menuPreview">
+  <div class="inner">
+    <h2 class="sec-h">قائمة العصائر</h2>
+    <p class="pv-sub">مختارات من أشهر عصائرنا وخلطاتنا — اضغط [+] لإضافتها إلى السلة</p>
+    <div class="pv-track"><article class="pv-card"><span class="pv-cat">خلطات</span><h3>خلطة نبض الطبيعة (كوب وسط)</h3><div class="pv-price">8 ريال</div><button class="addbtn" data-pv-add="خلطة نبض الطبيعة (كوب وسط)">+ إضافة</button></article><article class="pv-card"><span class="pv-cat">عصائر</span><h3>مانجو سادة (كوب وسط)</h3><div class="pv-price">8 ريال</div><button class="addbtn" data-pv-add="مانجو سادة (كوب وسط)">+ إضافة</button></article><article class="pv-card"><span class="pv-cat">عصائر</span><h3>فراولة (كوب وسط)</h3><div class="pv-price">8 ريال</div><button class="addbtn" data-pv-add="فراولة (كوب وسط)">+ إضافة</button></article><article class="pv-card"><span class="pv-cat">خلطات</span><h3>عوار قلب (كوب وسط)</h3><div class="pv-price">8 ريال</div><button class="addbtn" data-pv-add="عوار قلب (كوب وسط)">+ إضافة</button></article><article class="pv-card"><span class="pv-cat">خلطات</span><h3>أفوكادو مكسرات (كوب وسط)</h3><div class="pv-price">8 ريال</div><button class="addbtn" data-pv-add="أفوكادو مكسرات (كوب وسط)">+ إضافة</button></article><article class="pv-card"><span class="pv-cat">عصائر كبس</span><h3>برتقال كبس (كوب وسط)</h3><div class="pv-price">9 ريال</div><button class="addbtn" data-pv-add="برتقال كبس (كوب وسط)">+ إضافة</button></article><article class="pv-card"><span class="pv-cat">نكهات الموهيتو</span><h3>نكهة توت أزرق (كوب وسط)</h3><div class="pv-price">10 ريال</div><button class="addbtn" data-pv-add="نكهة توت أزرق (كوب وسط)">+ إضافة</button></article><article class="pv-card"><span class="pv-cat">الموكا الباردة</span><h3>موكا أوريو (كوب وسط)</h3><div class="pv-price">10 ريال</div><button class="addbtn" data-pv-add="موكا أوريو (كوب وسط)">+ إضافة</button></article><article class="pv-card"><span class="pv-cat">سلطة فواكه</span><h3>سلطة فواكه - صحن وسط</h3><div class="pv-price">25 ريال</div><button class="addbtn" data-pv-add="سلطة فواكه - صحن وسط">+ إضافة</button></article><article class="pv-card"><span class="pv-cat">عصائر فقر الدم</span><h3>توت بري (كوب وسط)</h3><div class="pv-price">10 ريال</div><button class="addbtn" data-pv-add="توت بري (كوب وسط)">+ إضافة</button></article><article class="pv-card"><span class="pv-cat">بوكسات</span><h3>بوكس وسط</h3><div class="pv-price">100 ريال</div><button class="addbtn" data-pv-add="بوكس وسط">+ إضافة</button></article><article class="pv-card"><span class="pv-cat">خلطات</span><h3>ليلة خميس (كوب وسط)</h3><div class="pv-price">8 ريال</div><button class="addbtn" data-pv-add="ليلة خميس (كوب وسط)">+ إضافة</button></article></div>
+    <a class="btn btn-gold pv-more" href="#menuSec">شاهد القائمة الكاملة</a>
+  </div>
+</section>
+
+<section class="menu-sec" id="menuSec">
+  <div class="inner">
+    <section class="offers-sec" id="offersSec" style="display:none"><div class="sec-title"><h2>🥤 العروض</h2><div class="rule"></div></div><div class="offers-grid" id="offersGrid"></div></section>
+
+    <div class="searchbar">
+      <input id="search" type="search" placeholder="ابحث عن صنف… مثال: مانجو، خلطات، موهيتو">
+      <nav class="cats" id="cats"></nav>
+    </div>
+
+    <main id="menu"></main>
+    <div class="noresult" id="noresult">لا توجد نتائج مطابقة لبحثك — جرّب كلمة أخرى.</div>
+  </div>
+</section>
+
+<div class="dark-band"><div class="wm">NABD AL-TABEAA</div><p>عصائر طبيعية • خلطات • موهيتو • موكا باردة • بوكسات</p></div>
+
+<section class="branches-sec" id="branches">
+  <div class="inner">
+    <h2>موقعنا</h2>
+    <p class="br-sub">زورونا أو اطلبوا عبر واتساب</p>
+    <div class="branch-card">
+      <h3>📍 حي الفهد - شارع الحسن بن علي بن أبي طالب - خلف فندق بارك إن</h3>
+      <p>عصائر نبض الطبيعة — اختياركم الأفضل للعصائر الطبيعية<br>الأسعار بالريال السعودي — رسوم التوصيل تُحسب حسب الموقع عند تأكيد الطلب<br>استعداد تام للحفلات والمناسبات</p>
+      <div class="bc-btns">
+        <a class="btn btn-gold" href="https://wa.me/966554812523?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%B9%D8%B5%D8%A7%D8%A6%D8%B1%20%D9%86%D8%A8%D8%B6%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D8%A9" target="_blank" rel="noopener">اطلب واتساب</a>
+        <a class="btn btn-ghost" href="tel:+966554812523">اتصال بالمحل</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery-sec" id="gallerySec">
+  <div class="inner">
+    <h2>من عصائرنا</h2>
+    <p class="gal-sub">أصناف من منيو نبض الطبيعة — الصور تظهر هنا عند إضافتها من لوحة التحكم</p>
+    <div class="gal-grid"><article class="gal-tile" data-tile="خلطة نبض الطبيعة (كوب وسط)"><img class="tile-img" style="display:none" alt=""><div class="gt-body"><h3>خلطة نبض الطبيعة (كوب وسط)</h3><div class="gt-price">8 ريال</div><button class="addbtn" data-pv-add="خلطة نبض الطبيعة (كوب وسط)">+ إضافة</button></div></article><article class="gal-tile" data-tile="مانجو سادة (كوب وسط)"><img class="tile-img" style="display:none" alt=""><div class="gt-body"><h3>مانجو سادة (كوب وسط)</h3><div class="gt-price">8 ريال</div><button class="addbtn" data-pv-add="مانجو سادة (كوب وسط)">+ إضافة</button></div></article><article class="gal-tile" data-tile="فراولة (كوب وسط)"><img class="tile-img" style="display:none" alt=""><div class="gt-body"><h3>فراولة (كوب وسط)</h3><div class="gt-price">8 ريال</div><button class="addbtn" data-pv-add="فراولة (كوب وسط)">+ إضافة</button></div></article><article class="gal-tile" data-tile="عوار قلب (كوب وسط)"><img class="tile-img" style="display:none" alt=""><div class="gt-body"><h3>عوار قلب (كوب وسط)</h3><div class="gt-price">8 ريال</div><button class="addbtn" data-pv-add="عوار قلب (كوب وسط)">+ إضافة</button></div></article><article class="gal-tile" data-tile="أفوكادو مكسرات (كوب وسط)"><img class="tile-img" style="display:none" alt=""><div class="gt-body"><h3>أفوكادو مكسرات (كوب وسط)</h3><div class="gt-price">8 ريال</div><button class="addbtn" data-pv-add="أفوكادو مكسرات (كوب وسط)">+ إضافة</button></div></article><article class="gal-tile" data-tile="برتقال كبس (كوب وسط)"><img class="tile-img" style="display:none" alt=""><div class="gt-body"><h3>برتقال كبس (كوب وسط)</h3><div class="gt-price">9 ريال</div><button class="addbtn" data-pv-add="برتقال كبس (كوب وسط)">+ إضافة</button></div></article><article class="gal-tile" data-tile="نكهة توت أزرق (كوب وسط)"><img class="tile-img" style="display:none" alt=""><div class="gt-body"><h3>نكهة توت أزرق (كوب وسط)</h3><div class="gt-price">10 ريال</div><button class="addbtn" data-pv-add="نكهة توت أزرق (كوب وسط)">+ إضافة</button></div></article><article class="gal-tile" data-tile="موكا أوريو (كوب وسط)"><img class="tile-img" style="display:none" alt=""><div class="gt-body"><h3>موكا أوريو (كوب وسط)</h3><div class="gt-price">10 ريال</div><button class="addbtn" data-pv-add="موكا أوريو (كوب وسط)">+ إضافة</button></div></article><article class="gal-tile" data-tile="سلطة فواكه - صحن وسط"><img class="tile-img" style="display:none" alt=""><div class="gt-body"><h3>سلطة فواكه - صحن وسط</h3><div class="gt-price">25 ريال</div><button class="addbtn" data-pv-add="سلطة فواكه - صحن وسط">+ إضافة</button></div></article></div>
+  </div>
+</section>
+
+<section class="about-sec" id="about">
+  <div class="inner">
+    <h2>من نحن</h2>
+    <p>عصائر نبض الطبيعة — اختياركم الأفضل للعصائر الطبيعية في حي الفهد - شارع الحسن بن علي بن أبي طالب - خلف فندق بارك إن. نقدّم العصائر الطازجة والخلطات والموهيتو والموكا الباردة وسلطة الفواكه والبوكسات، مع استعداد تام للحفلات والمناسبات.</p>
+    <div class="about-chips"><span>عصائر طبيعية</span><span>خلطات</span><span>موهيتو</span><span>موكا باردة</span><span>حفلات ومناسبات</span></div>
+  </div>
+</section>
+
+<footer class="site-footer" id="contact">
+  <div class="inner">
+    <img class="f-logo" src="assets/logo.svg?v=1" alt="شعار نبض الطبيعة">
+    <h2>عصائر نبض الطبيعة</h2>
+    <div class="f-en">NABD AL-TABEAA</div>
+    <nav>
+      <a href="#top">الرئيسية</a>
+      <a href="#menuSec">القائمة</a>
+      <a href="#about">من نحن</a>
+      <a href="#branches">موقعنا</a>
+      <a href="#contact">اتصل بنا</a>
+    </nav>
+    <div><a class="phone" href="tel:+966554812523">0554 812 523</a></div>
+    <div class="f-note">عصائر نبض الطبيعة — اختياركم الأفضل للعصائر الطبيعية<br>حي الفهد - شارع الحسن بن علي بن أبي طالب - خلف فندق بارك إن<br>الأسعار بالريال السعودي — رسوم التوصيل تُحسب حسب الموقع عند تأكيد الطلب</div>
+    <div class="f-btns">
+      <a class="btn btn-gold" href="https://wa.me/966554812523?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%B9%D8%B5%D8%A7%D8%A6%D8%B1%20%D9%86%D8%A8%D8%B6%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D8%A9" target="_blank" rel="noopener">اطلب واتساب</a>
+      <a class="btn btn-ghost" href="tel:+966554812523">اتصال بالمحل</a>
+    </div>
+    <div style="margin-top:16px"><button class="adminlink" id="openAdmin">لوحة التحكم</button></div>
+    <svg class="wave" viewBox="0 0 100 20" preserveAspectRatio="none"><path d="M0 12 Q 12 4 25 12 T 50 12 T 75 12 T 100 12" fill="none" stroke="#b7d929" stroke-width="1.6"/><path d="M0 17 Q 12 9 25 17 T 50 17 T 75 17 T 100 17" fill="none" stroke="#c1272d" stroke-width="1" opacity=".7"/></svg>
+    <div class="version">© 2026 عصائر نبض الطبيعة — جميع الحقوق محفوظة</div>
+  </div>
+</footer>
+
+<div class="cartbar" id="cartbar" style="display:none"><button id="openCart"></button></div>
+<div class="bottom-actions"><a class="bottom-wa" href="https://wa.me/966554812523?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%B9%D8%B5%D8%A7%D8%A6%D8%B1%20%D9%86%D8%A8%D8%B6%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D8%A9" target="_blank" rel="noopener">طلب عبر واتساب</a><a class="bottom-call" href="tel:+966554812523">مكالمة هاتفية</a></div>
+
+<div class="overlay" id="sauceOverlay">
+  <div class="sheet">
+    <h2 id="sauceTitle">اختر الصوص</h2>
+    <div class="sauces" id="sauceList"></div>
+    <div style="display:flex;gap:10px;margin-top:8px">
+      <button class="btn btn-gold" id="sauceConfirm" style="flex:1">أضف للسلة</button>
+      <button class="closebtn" data-close="sauceOverlay">إلغاء</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="cartOverlay">
+  <div class="sheet">
+    <h2>سلة الطلبات 🧺</h2>
+    <div id="cartItems"></div>
+    <div class="totals"><span>الإجمالي</span><span id="cartTotal"></span></div>
+    <div class="form">
+      <input id="custName" placeholder="الاسم">
+      <input id="custPhone" inputmode="tel" placeholder="رقم الجوال">
+      <div class="radio">
+        <label id="lblDelivery" class="sel"><input type="radio" name="otype" value="توصيل" checked>🛵 توصيل للموقع</label>
+        <label id="lblPickup"><input type="radio" name="otype" value="استلام من المطعم">🏪 استلام من الفرع</label>
+      </div>
+      <div id="addressField">
+        <label class="flabel" for="custAddr">📍 موقع العميل / تفاصيل العنوان بالتفصيل أو رابط الموقع</label>
+        <textarea id="custAddr" rows="2" placeholder="اكتب الحي، الشارع، رقم المبنى، أو الصق رابط موقعك من خرائط جوجل هنا..."></textarea>
+      </div>
+      <div class="delivery-note" id="deliveryFeeNote">🛵 في حالة التوصيل تُضاف رسوم التوصيل حسب الموقع وتُحسب عند تأكيد الطلب</div>
+      <textarea id="custNotes" rows="2" placeholder="ملاحظات على الطلب (اختياري)"></textarea>
+    </div>
+    <div style="display:flex;gap:10px;margin-top:14px">
+      <button class="btn btn-gold" id="sendOrder" style="flex:1">إرسال الطلب واتساب</button>
+      <button class="closebtn" data-close="cartOverlay">متابعة التصفح</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="adminOverlay">
+  <div class="sheet">
+    <h2>لوحة تحكم المنيو</h2><div id="adminCounters" style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px"><span style="display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;border:1.5px solid rgba(128,128,128,.45);background:rgba(128,128,128,.12);font-weight:700">👁 عدد الزوار: <b id="admin-vc-num">…</b></span><span style="display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;border:1.5px solid rgba(128,128,128,.45);background:rgba(128,128,128,.12);font-weight:700">🧾 عدد الطلبات: <b id="admin-oc-num">…</b></span></div>
+    <p class="admin-note">عدّل الأصناف والأسعار والصور واضغط حفظ. أي تعديل تحفظه هنا بيتنشر أونلاين ويظهر لكل العملاء فورًا.</p>
+    <div id="adminLogin">
+      <div class="admin-form">
+        <input id="adminPin" inputmode="numeric" type="password" placeholder="رمز الدخول">
+        <button class="btn btn-gold" id="adminLoginBtn">دخول</button>
+      </div>
+    </div>
+    <div id="adminPanel" style="display:none">
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px">
+        <span id="adminAuthState" style="font-size:14px;font-weight:700">النشر الأونلاين جاهز — أي حفظ يظهر للعملاء</span>
+        <button type="button" class="closebtn" id="adminPublish">نشر التعديلات أونلاين</button>
+      </div>
+      <div class="offer-admin">
+        <h3>العروض</h3>
+        <div class="admin-form">
+          <input id="offerTitle" placeholder="عنوان العرض">
+          <textarea id="offerDesc" rows="2" placeholder="تفاصيل العرض (اختياري)"></textarea>
+          <input id="offerPrice" inputmode="decimal" placeholder="سعر العرض بالريال (اختياري)">
+          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+            <label for="offerImgFile" style="border:1.5px solid var(--gold);color:var(--gold2);border-radius:999px;padding:9px 16px;font-weight:800;cursor:pointer;font-size:14px">إرفاق صورة العرض</label>
+            <input id="offerImgFile" type="file" accept="image/*" style="display:none">
+            <img id="offerImgPreview" class="admin-imgprev" alt="معاينة صورة العرض">
+            <button type="button" class="closebtn" id="offerImgClear" style="display:none">حذف الصورة</button>
+          </div>
+          <div style="display:flex;gap:10px">
+            <button class="btn btn-gold" id="offerSave" style="flex:1">إضافة عرض</button>
+            <button class="closebtn" id="offerNew">عرض جديد</button>
+          </div>
+        </div>
+        <div id="offerList"></div>
+      </div>
+      <div class="admin-form">
+        <select id="adminCat"></select>
+        <input id="adminName" placeholder="اسم الصنف">
+        <textarea id="adminDesc" rows="2" placeholder="الوصف (اختياري)"></textarea>
+        <input id="adminPrice" inputmode="decimal" placeholder="السعر بالريال">
+        <input id="adminCal" inputmode="numeric" placeholder="السعرات (اختياري)">
+        <input id="adminImgUrl" placeholder="رابط صورة المنتج (اختياري)">
+        <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+          <label for="adminImgFile" style="border:1.5px solid var(--gold);color:var(--gold2);border-radius:999px;padding:9px 16px;font-weight:800;cursor:pointer;font-size:14px">اختر صورة من الجهاز</label>
+          <input id="adminImgFile" type="file" accept="image/*" style="display:none">
+          <img id="adminImgPreview" class="admin-imgprev" alt="معاينة صورة المنتج">
+          <button type="button" class="closebtn" id="adminImgClear" style="display:none">حذف الصورة</button>
+        </div>
+        <select id="adminSauce">
+          <option value="">بدون صوص</option>
+          <option value="bags">صوص أكياس</option>
+          <option value="tajin">صوص طواجن</option>
+        </select>
+        <label class="admin-check"><input id="adminToday" type="checkbox"> سعر اليوم (بدون سعر ثابت)</label>
+        <label class="admin-check"><input id="adminHot" type="checkbox"> الأكثر طلبًا</label>
+        <div style="display:flex;gap:10px">
+          <button class="btn btn-gold" id="adminSave" style="flex:1">حفظ الصنف</button>
+          <button class="closebtn" id="adminNew">صنف جديد</button>
+        </div>
+      </div>
+      <div class="admin-grid" id="adminList"></div>
+      <div class="admin-tools">
+        <button id="adminExport">تصدير المنيو</button>
+        <label for="adminImport">استيراد منيو</label>
+        <input id="adminImport" type="file" accept="application/json" style="display:none">
+        <button id="adminReset">استرجاع الأصلي</button>
+      </div>
+    </div>
+    <div style="display:flex;gap:10px;margin-top:14px">
+      <button class="closebtn" data-close="adminOverlay" style="flex:1">إغلاق</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script>
+const WA="966554812523";
+const SAUCES_BAGS=[];
+const SAUCES_TAJIN=[];
+const DEFAULT_MENU=[{"id": "juices", "name": "عصائر", "items": [{"n": "عصائر مكس (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "عصائر مكس (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "عصائر مكس (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "عصائر مكس (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "عصائر مكس (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "شمندر برتقال (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "شمندر برتقال (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "شمندر برتقال (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "شمندر برتقال (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "شمندر برتقال (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "شمندر رمان (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "شمندر رمان (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "شمندر رمان (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "شمندر رمان (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "شمندر رمان (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "مانجو جزر (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "مانجو جزر (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "مانجو جزر (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "مانجو جزر (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "مانجو جزر (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "مانجو برتقال (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "مانجو برتقال (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "مانجو برتقال (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "مانجو برتقال (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "مانجو برتقال (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "برتقال أناناس (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "برتقال أناناس (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "برتقال أناناس (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "برتقال أناناس (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "برتقال أناناس (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "برتقال جزر (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "برتقال جزر (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "برتقال جزر (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "برتقال جزر (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "برتقال جزر (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "أناناس رمان (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "أناناس رمان (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "أناناس رمان (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "أناناس رمان (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "أناناس رمان (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "كيوي ليمون (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "كيوي ليمون (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "كيوي ليمون (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "كيوي ليمون (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "كيوي ليمون (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "ليمون نعناع (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "ليمون نعناع (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "ليمون نعناع (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "ليمون نعناع (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "ليمون نعناع (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "زنجبيل ليمون (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "زنجبيل ليمون (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "زنجبيل ليمون (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "زنجبيل ليمون (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "زنجبيل ليمون (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "منعش سداسي (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "منعش سداسي (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "منعش سداسي (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "منعش سداسي (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "منعش سداسي (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "عنب كوكتيل (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "عنب كوكتيل (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "عنب كوكتيل (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "عنب كوكتيل (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "عنب كوكتيل (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "برتقال رمان (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "برتقال رمان (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "برتقال رمان (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "برتقال رمان (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "برتقال رمان (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "رمان برتقال فراولة (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "رمان برتقال فراولة (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "رمان برتقال فراولة (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "رمان برتقال فراولة (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "رمان برتقال فراولة (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "برتقال خوخ (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "برتقال خوخ (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "برتقال خوخ (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "برتقال خوخ (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "برتقال خوخ (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "حبحب رمان (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "حبحب رمان (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "حبحب رمان (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "حبحب رمان (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "حبحب رمان (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "زبيب أسود (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "زبيب أسود (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "زبيب أسود (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "زبيب أسود (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "زبيب أسود (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "ليمون نعناع زنجبيل (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "ليمون نعناع زنجبيل (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "ليمون نعناع زنجبيل (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "ليمون نعناع زنجبيل (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "ليمون نعناع زنجبيل (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "تفاح كيوي (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "تفاح كيوي (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "تفاح كيوي (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "تفاح كيوي (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "تفاح كيوي (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "موز خوخ (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "موز خوخ (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "موز خوخ (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "موز خوخ (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "موز خوخ (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "كيوي (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "كيوي (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "كيوي (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "كيوي (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "كيوي (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "أناناس (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "أناناس (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "أناناس (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "أناناس (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "أناناس (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "خوخ (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "خوخ (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "خوخ (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "خوخ (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "خوخ (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "برتقال خلاط (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "برتقال خلاط (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "برتقال خلاط (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "برتقال خلاط (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "برتقال خلاط (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "جوافه (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "جوافه (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "جوافه (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "جوافه (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "جوافه (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "شمندر (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "شمندر (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "شمندر (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "شمندر (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "شمندر (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "تفاح أحمر (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "تفاح أحمر (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "تفاح أحمر (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "تفاح أحمر (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "تفاح أحمر (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "تفاح أخضر (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "تفاح أخضر (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "تفاح أخضر (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "تفاح أخضر (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "تفاح أخضر (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "موز (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "موز (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "موز (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "موز (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "موز (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "توت (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "توت (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "توت (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "توت (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "توت (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "ليمون (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "ليمون (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "ليمون (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "ليمون (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "ليمون (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "عنب (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "عنب (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "عنب (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "عنب (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "عنب (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "عنب توت (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "عنب توت (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "عنب توت (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "عنب توت (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "عنب توت (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "فراولة (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "فراولة (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "فراولة (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "فراولة (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "فراولة (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "مانجو سادة (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "مانجو سادة (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "مانجو سادة (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "مانجو سادة (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "مانجو سادة (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "مانجو حليب (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "مانجو حليب (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "مانجو حليب (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "مانجو حليب (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "مانجو حليب (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "شمام سادة (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "شمام سادة (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "شمام سادة (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "شمام سادة (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "شمام سادة (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "شمام حليب (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "شمام حليب (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "شمام حليب (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "شمام حليب (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "شمام حليب (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "رمان (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "رمان (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "رمان (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "رمان (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "رمان (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "حبحب (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "حبحب (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "حبحب (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "حبحب (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "حبحب (جالون لتر ونص)", "d": "", "p": 22, "c": null}]}, {"id": "mixes", "name": "خلطات", "items": [{"n": "خلطة نبض الطبيعة (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "خلطة نبض الطبيعة (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "خلطة نبض الطبيعة (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "خلطة نبض الطبيعة (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "خلطة نبض الطبيعة (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "لمسات المعلم (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "لمسات المعلم (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "لمسات المعلم (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "لمسات المعلم (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "لمسات المعلم (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "ليلة خميس (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "ليلة خميس (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "ليلة خميس (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "ليلة خميس (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "ليلة خميس (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "عصير عرائسي (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "عصير عرائسي (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "عصير عرائسي (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "عصير عرائسي (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "عصير عرائسي (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "عرائسي ملكي (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "عرائسي ملكي (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "عرائسي ملكي (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "عرائسي ملكي (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "عرائسي ملكي (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "أفوكادو سادة (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "أفوكادو سادة (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "أفوكادو سادة (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "أفوكادو سادة (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "أفوكادو سادة (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "أفوكادو مكسرات (كوب صغير)", "d": "", "p": 6, "c": null}, {"n": "أفوكادو مكسرات (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "أفوكادو مكسرات (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "أفوكادو مكسرات (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "أفوكادو مكسرات (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "أفوكادو تمر (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "أفوكادو تمر (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "أفوكادو تمر (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "أفوكادو تمر (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "أفوكادو تمر (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "أفوكادو عسل (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "أفوكادو عسل (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "أفوكادو عسل (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "أفوكادو عسل (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "أفوكادو عسل (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "أفوكادو عدني (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "أفوكادو عدني (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "أفوكادو عدني (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "أفوكادو عدني (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "أفوكادو عدني (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "كوكتيل ملكي (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "كوكتيل ملكي (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "كوكتيل ملكي (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "كوكتيل ملكي (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "كوكتيل ملكي (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "كوكتيل فرنسي (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "كوكتيل فرنسي (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "كوكتيل فرنسي (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "كوكتيل فرنسي (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "كوكتيل فرنسي (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "كوكتيل رومانسي (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "كوكتيل رومانسي (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "كوكتيل رومانسي (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "كوكتيل رومانسي (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "كوكتيل رومانسي (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "عوار قلب (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "عوار قلب (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "عوار قلب (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "عوار قلب (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "عوار قلب (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "أصفهاني (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "أصفهاني (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "أصفهاني (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "أصفهاني (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "أصفهاني (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "عصير جي (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "عصير جي (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "عصير جي (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "عصير جي (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "عصير جي (جالون لتر ونص)", "d": "", "p": 22, "c": null}, {"n": "كوكتيل سادة (كوب صغير)", "d": "", "p": 5, "c": null}, {"n": "كوكتيل سادة (كوب وسط)", "d": "", "p": 8, "c": null}, {"n": "كوكتيل سادة (كوب كبير)", "d": "", "p": 10, "c": null}, {"n": "كوكتيل سادة (جالون لتر)", "d": "", "p": 17, "c": null}, {"n": "كوكتيل سادة (جالون لتر ونص)", "d": "", "p": 22, "c": null}]}, {"id": "fruit-salad", "name": "سلطة فواكه", "items": [{"n": "سلطة فواكه - كوب وسط", "d": "", "p": 10, "c": null}, {"n": "سلطة فواكه - كوب كبير", "d": "", "p": 15, "c": null}, {"n": "سلطة فواكه - صحن صغير", "d": "", "p": 15, "c": null}, {"n": "سلطة فواكه - صحن وسط", "d": "", "p": 25, "c": null}, {"n": "سلطة فواكه - صحن كبير", "d": "", "p": 35, "c": null}]}, {"id": "mojito", "name": "نكهات الموهيتو", "items": [{"n": "نكهة كود رد (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "نكهة كود رد (كوب كبير)", "d": "", "p": 15, "c": null}, {"n": "نكهة كود رد توت (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "نكهة كود رد توت (كوب كبير)", "d": "", "p": 15, "c": null}, {"n": "نكهة توت أحمر (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "نكهة توت أحمر (كوب كبير)", "d": "", "p": 15, "c": null}, {"n": "نكهة تفاح (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "نكهة تفاح (كوب كبير)", "d": "", "p": 15, "c": null}, {"n": "نكهة توت أزرق (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "نكهة توت أزرق (كوب كبير)", "d": "", "p": 15, "c": null}, {"n": "نكهة غازي كوكتيل (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "نكهة غازي كوكتيل (كوب كبير)", "d": "", "p": 15, "c": null}]}, {"id": "mocha", "name": "الموكا الباردة", "items": [{"n": "موكا شوكولاته (كوب صغير)", "d": "", "p": 8, "c": null}, {"n": "موكا شوكولاته (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "موكا شوكولاته (كوب كبير)", "d": "", "p": 15, "c": null}, {"n": "موكا عادي (كوب صغير)", "d": "", "p": 8, "c": null}, {"n": "موكا عادي (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "موكا عادي (كوب كبير)", "d": "", "p": 15, "c": null}, {"n": "موكا فراولة (كوب صغير)", "d": "", "p": 8, "c": null}, {"n": "موكا فراولة (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "موكا فراولة (كوب كبير)", "d": "", "p": 15, "c": null}, {"n": "موكا جالكسي (كوب صغير)", "d": "", "p": 8, "c": null}, {"n": "موكا جالكسي (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "موكا جالكسي (كوب كبير)", "d": "", "p": 15, "c": null}, {"n": "موكا أوريو (كوب صغير)", "d": "", "p": 8, "c": null}, {"n": "موكا أوريو (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "موكا أوريو (كوب كبير)", "d": "", "p": 15, "c": null}]}, {"id": "boxes", "name": "بوكسات", "items": [{"n": "بوكس صغير", "d": "العدد: 10", "p": 50, "c": null}, {"n": "بوكس وسط", "d": "العدد: 20", "p": 100, "c": null}, {"n": "بوكس كبير", "d": "العدد: 30", "p": 150, "c": null}]}, {"id": "anemia", "name": "عصائر فقر الدم", "items": [{"n": "شمندر زبيب (كوب صغير)", "d": "", "p": 7, "c": null}, {"n": "شمندر زبيب (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "شمندر زبيب (كوب كبير)", "d": "", "p": 15, "c": null}, {"n": "شمندر زبيب (جالون لتر)", "d": "", "p": 20, "c": null}, {"n": "شمندر زبيب (جالون لتر ونص)", "d": "", "p": 25, "c": null}, {"n": "توت بري (كوب صغير)", "d": "", "p": 7, "c": null}, {"n": "توت بري (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "توت بري (كوب كبير)", "d": "", "p": 15, "c": null}, {"n": "توت بري (جالون لتر)", "d": "", "p": 20, "c": null}, {"n": "توت بري (جالون لتر ونص)", "d": "", "p": 25, "c": null}, {"n": "عنب وتوت (كوب صغير)", "d": "", "p": 7, "c": null}, {"n": "عنب وتوت (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "عنب وتوت (كوب كبير)", "d": "", "p": 15, "c": null}, {"n": "عنب وتوت (جالون لتر)", "d": "", "p": 20, "c": null}, {"n": "عنب وتوت (جالون لتر ونص)", "d": "", "p": 25, "c": null}, {"n": "رمان وتوت (كوب صغير)", "d": "", "p": 7, "c": null}, {"n": "رمان وتوت (كوب وسط)", "d": "", "p": 10, "c": null}, {"n": "رمان وتوت (كوب كبير)", "d": "", "p": 15, "c": null}, {"n": "رمان وتوت (جالون لتر)", "d": "", "p": 20, "c": null}, {"n": "رمان وتوت (جالون لتر ونص)", "d": "", "p": 25, "c": null}]}, {"id": "pressed", "name": "عصائر كبس", "items": [{"n": "برتقال كبس (كوب صغير)", "d": "", "p": 7, "c": null}, {"n": "برتقال كبس (كوب وسط)", "d": "", "p": 9, "c": null}, {"n": "برتقال كبس (كوب كبير)", "d": "", "p": 12, "c": null}, {"n": "برتقال كبس (جالون لتر)", "d": "", "p": 23, "c": null}, {"n": "برتقال كبس (جالون لتر ونص)", "d": "", "p": 33, "c": null}, {"n": "جزر كبس (كوب صغير)", "d": "", "p": 7, "c": null}, {"n": "جزر كبس (كوب وسط)", "d": "", "p": 9, "c": null}, {"n": "جزر كبس (كوب كبير)", "d": "", "p": 12, "c": null}, {"n": "جزر كبس (جالون لتر)", "d": "", "p": 23, "c": null}, {"n": "جزر كبس (جالون لتر ونص)", "d": "", "p": 33, "c": null}, {"n": "شمندر كبس (كوب صغير)", "d": "", "p": 7, "c": null}, {"n": "شمندر كبس (كوب وسط)", "d": "", "p": 9, "c": null}, {"n": "شمندر كبس (كوب كبير)", "d": "", "p": 12, "c": null}, {"n": "شمندر كبس (جالون لتر)", "d": "", "p": 23, "c": null}, {"n": "شمندر كبس (جالون لتر ونص)", "d": "", "p": 33, "c": null}, {"n": "برتقال مانجو كبس (كوب صغير)", "d": "", "p": 7, "c": null}, {"n": "برتقال مانجو كبس (كوب وسط)", "d": "", "p": 9, "c": null}, {"n": "برتقال مانجو كبس (كوب كبير)", "d": "", "p": 12, "c": null}, {"n": "برتقال مانجو كبس (جالون لتر)", "d": "", "p": 23, "c": null}, {"n": "برتقال مانجو كبس (جالون لتر ونص)", "d": "", "p": 33, "c": null}]}];
+const MENU_KEY="nabd_menu_v1";
+function validMenu(m){return Array.isArray(m)&&m.length&&m.every(s=>s&&s.id&&s.name&&Array.isArray(s.items)&&s.items.every(it=>it&&typeof it.n==="string"))}
+const MENU_ORDER=["juices", "mixes", "fruit-salad", "mojito", "mocha", "boxes", "anemia", "pressed"];
+function loadMenu(){
+  try{
+    const saved=JSON.parse(localStorage.getItem(MENU_KEY)||"null");
+    if(validMenu(saved)){saved.sort((a,b)=>{const ia=MENU_ORDER.indexOf(a.id),ib=MENU_ORDER.indexOf(b.id);return (ia<0?99:ia)-(ib<0?99:ib)});return saved}
+  }catch(e){}
+  return JSON.parse(JSON.stringify(DEFAULT_MENU));
+}
+let MENU=loadMenu();
+const OFFERS_KEY="nabd_offers_v1",OFFER_IMAGES_KEY="nabd_offer_images_v1";
+const DEFAULT_OFFERS=[{"id":"opening","title":"عرض الافتتاح: كوب كاش & كوب ببلاش 🥤","desc":"بمناسبة الافتتاح — استعداد تام للحفلات والمناسبات","price":null,"imgKey":"","imgUrl":""}];
+function validOffers(a){return Array.isArray(a)&&a.every(o=>o&&o.id&&o.title)}
+function loadOffers(){try{const s=JSON.parse(localStorage.getItem(OFFERS_KEY)||"null");if(validOffers(s))return s}catch(e){}return JSON.parse(JSON.stringify(DEFAULT_OFFERS))}
+let OFFERS=loadOffers();let OFFER_IMAGES={};try{OFFER_IMAGES=JSON.parse(localStorage.getItem(OFFER_IMAGES_KEY)||"{}")}catch(e){OFFER_IMAGES={}}
+let knownOfferImgNames=new Set(Object.keys(OFFER_IMAGES));
+function offerImgKey(id){return "__offer__:"+id}
+function offerImg(o){return (o.imgKey&&OFFER_IMAGES[o.imgKey])||o.imgUrl||""}
+function offersForOnline(){return OFFERS.map(o=>({id:o.id,title:o.title,desc:o.desc||"",price:(o.price===""||o.price==null?null:Number(o.price)),imgKey:o.imgKey||"",imgUrl:o.imgUrl||""}))}
+function saveOffersLocal(){try{localStorage.setItem(OFFERS_KEY,JSON.stringify(OFFERS));localStorage.setItem(OFFER_IMAGES_KEY,JSON.stringify(OFFER_IMAGES))}catch(e){}}
+function escOffer(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+const FIREBASE_CONFIG={apiKey:"AIzaSyAVAislyGdJLn1jeRHjZ6UZAoQdIj0-VfU",authDomain:"amu-shrimbo.firebaseapp.com",projectId:"amu-shrimbo",storageBucket:"amu-shrimbo.firebasestorage.app",messagingSenderId:"751293590743",appId:"1:751293590743:web:f8e528885fbb3108451492"};
+const MENU_ID='nabd-al-tabeaa';
+let pubProof='';
+async function derivePubProof(pin){const enc=new TextEncoder();const key=await crypto.subtle.importKey('raw',enc.encode(pin),'PBKDF2',false,['deriveBits']);const bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt:enc.encode('shahino-menu-v2:'+MENU_ID),iterations:210000,hash:'SHA-256'},key,256);return [...new Uint8Array(bits)].map(b=>b.toString(16).padStart(2,'0')).join('')}
+async function verifyPin(pin){pin=String(pin||'').trim();if(pin.length<8)return false;try{pubProof=await derivePubProof(pin);if(!db||!auth||!await ensureAnon()){pubProof='';return false}await db.collection('publishProofs').doc(MENU_ID).set({pub:pubProof,uid:auth.currentUser.uid,updatedAt:firebase.firestore.FieldValue.serverTimestamp()});return true}catch(e){pubProof='';return false}}
+let db=null,auth=null,panelUnlocked=false,knownImgNames=new Set();
+try{if(window.firebase){firebase.initializeApp(FIREBASE_CONFIG);db=firebase.firestore();auth=firebase.auth()}}catch(e){}
+function isAdmin(){return panelUnlocked}
+async function ensureAnon(){if(!auth)return false;if(auth.currentUser)return true;try{await auth.signInAnonymously();return true}catch(e){return false}}
+function menuForOnline(){return MENU.map(s=>({id:s.id,name:s.name,note:s.note||"",items:s.items.map(it=>{const c={...it};delete c.img;return c})}))}
+async function publishOnline(silent){
+  if(!db||!panelUnlocked||!pubProof)return false;
+  try{
+    if(!await ensureAnon())throw new Error('auth');
+    const now=firebase.firestore.FieldValue.serverTimestamp();
+    const batch=db.batch();
+    batch.set(db.collection('publishProofs').doc(MENU_ID),{pub:pubProof,uid:auth.currentUser.uid,updatedAt:now});
+    batch.set(db.collection('menus').doc(MENU_ID),{json:JSON.stringify(menuForOnline()),offersJson:JSON.stringify(offersForOnline()),updatedAt:now});
+    MENU.forEach(s=>s.items.forEach(it=>{const ref=db.collection('nabdImages').doc(encodeURIComponent(it.n));if(it.img){batch.set(ref,{name:it.n,img:it.img,updatedAt:now});knownImgNames.add(it.n)}else if(knownImgNames.has(it.n)){batch.set(ref,{name:it.n,img:'',deleted:true,updatedAt:now});knownImgNames.delete(it.n)}}));
+    Object.keys(OFFER_IMAGES).forEach(k=>{batch.set(db.collection('nabdImages').doc(encodeURIComponent(k)),{name:k,img:OFFER_IMAGES[k],updatedAt:now});knownOfferImgNames.add(k)});knownOfferImgNames.forEach(k=>{if(!OFFER_IMAGES[k])batch.set(db.collection('nabdImages').doc(encodeURIComponent(k)),{name:k,img:'',deleted:true,updatedAt:now})});
+    await batch.commit();
+    try{localStorage.removeItem('nabd_pending_publish')}catch(e){}
+    if(!silent)toast("تم النشر أونلاين — ظاهر للعملاء الآن");
+    return true;
+  }catch(e){if(!silent)toast("تعذر النشر أونلاين — جرّب تاني");return false}
+}
+async function loadOnline(){
+  if(!db)return;
+  try{
+    const snap=await db.collection("menus").doc(MENU_ID).get();
+    if(!snap.exists)return;
+    const data=JSON.parse(snap.data().json||"null");
+    if(!validMenu(data))return;
+    const off=JSON.parse(snap.data().offersJson||"null");if(validOffers(off))OFFERS=off;
+    const imgs=await db.collection("nabdImages").get();
+    const map={};imgs.forEach(d=>{const v=d.data();if(v&&v.name&&v.img){if(v.name.startsWith("__offer__:")){OFFER_IMAGES[v.name]=v.img;knownOfferImgNames.add(v.name)}else{map[v.name]=v.img;knownImgNames.add(v.name)}}});
+    data.forEach(s=>s.items.forEach(it=>{if(map[it.n])it.img=map[it.n]}));
+    data.sort((a,b)=>{const ia=MENU_ORDER.indexOf(a.id),ib=MENU_ORDER.indexOf(b.id);return (ia<0?99:ia)-(ib<0?99:ib)});
+    MENU=data;try{localStorage.setItem(MENU_KEY,JSON.stringify(MENU))}catch(e){}saveOffersLocal();
+    rebuildAll();pruneCart();renderCats();renderOffers();renderMenu();
+    if(document.getElementById("adminPanel").style.display==="block")renderAdmin();
+  }catch(e){}
+}
+function updateAdminAuthUI(){
+  const el=document.getElementById("adminAuthState");if(!el)return;
+  el.textContent="النشر الأونلاين جاهز — أي حفظ يظهر للعملاء";
+}
+
+let ALL={};
+function rebuildAll(){ALL={};MENU.forEach(s=>s.items.forEach(it=>ALL[it.n]=it));OFFERS.forEach(o=>{if(o.price!=null&&o.price!=="")ALL[o.title]={n:o.title,d:o.desc||"",p:Number(o.price),offer:true}})}
+rebuildAll();
+let cart={}; try{cart=JSON.parse(localStorage.getItem("nabd_cart")||"{}")}catch(e){}
+function pruneCart(){Object.keys(cart).forEach(k=>{if(!ALL[k.split("|")[0]])delete cart[k]})}
+pruneCart();
+window.nabdGetMenu=()=>MENU;
+window.nabdSetMenu=(m)=>{if(!validMenu(m))return false;MENU=m;localStorage.setItem(MENU_KEY,JSON.stringify(MENU));rebuildAll();pruneCart();saveCart();renderCats();renderMenu();if(document.getElementById("adminPanel").style.display==="block")renderAdmin();return true};
+const $=id=>document.getElementById(id);
+const money=v=>v+" ريال";
+function keyOf(n,sauce){return sauce?n+"|"+sauce:n}
+function qtyOf(n){let q=0;Object.keys(cart).forEach(k=>{if(k===n||k.startsWith(n+"|"))q+=cart[k]});return q}
+function saveCart(){localStorage.setItem("nabd_cart",JSON.stringify(cart))}
+function toast(msg){const t=$("toast");t.textContent=msg;t.style.display="block";setTimeout(()=>t.style.display="none",1800)}
+
+function renderOffers(){const sec=$("offersSec"),grid=$("offersGrid");if(!sec||!grid)return;const list=OFFERS.filter(o=>o&&o.title);if(!list.length){sec.style.display="none";grid.innerHTML="";return}sec.style.display="block";grid.innerHTML=list.map(o=>{const img=offerImg(o);const price=(o.price===""||o.price==null)?"":`<div class="offer-price">${Number(o.price)} ريال</div>`;const btn=(o.price===""||o.price==null)?"":`<div class="offer-actions"><button class="addbtn" data-offer-add="${escOffer(o.id)}">+ أضف العرض</button></div>`;return `<article class="offer-card">${img?`<img class="offer-img" src="${escOffer(img)}" alt="${escOffer(o.title)}" loading="lazy" onerror="this.remove()">`:""}<div><h3>${escOffer(o.title)}</h3>${o.desc?`<p>${escOffer(o.desc)}</p>`:""}${price}${btn}</div></article>`}).join("");document.querySelectorAll("[data-offer-add]").forEach(b=>b.onclick=()=>addOffer(b.dataset.offerAdd))}
+function addOffer(id){const o=OFFERS.find(x=>x.id===id);if(!o||o.price==null)return;rebuildAll();cart[o.title]=(cart[o.title]||0)+1;saveCart();renderOffers();renderMenu();toast("أُضيف العرض: "+o.title)}
+function renderCats(){
+  $("cats").innerHTML=MENU.map(s=>`<button class="catbtn" data-cat="${s.id}">${s.name}</button>`).join("");
+  document.querySelectorAll(".catbtn").forEach(b=>b.onclick=()=>{
+    document.querySelectorAll(".catbtn").forEach(x=>x.classList.remove("active"));b.classList.add("active");
+    document.getElementById("sec-"+b.dataset.cat)?.scrollIntoView({behavior:"smooth"});
+  });
+}
+function cardHTML(it){
+  const q=qtyOf(it.n);
+  const price=it.p===null?`<div class="price-line">سعر اليوم</div>`:`<div class="price-line">${it.p} ريال</div>`;
+  const cal=it.c?`<span class="pill pill-cal">${it.c} سعرة</span>`:"";
+  const hot=it.hot?`<span class="pill" style="background:#c0392b;color:#fff">الأكثر طلبًا ⭐</span>`:"";
+  let action;
+  if(q){action=`<div class="qty"><button data-dec="${it.n}">−</button><b>${q}</b><button data-add="${it.n}">+</button></div>`}
+  else if(it.sauce){action=`<button class="addbtn" data-add="${it.n}">خيارات</button>`}
+  else{action=`<button class="addbtn" data-add="${it.n}">+ إضافة</button>`}
+  const imgBox=`<div class="card-imgwrap"><span>🥤</span>${it.img?`<img src="${it.img}" alt="${it.n}" loading="lazy" onerror="this.remove()">`:""}</div>`;
+  return `<article class="card" data-name="${it.n}">${imgBox}<div class="card-text"><h3>${it.n}</h3>${it.d?`<p>${it.d}</p>`:""}<div class="meta">${cal}${hot}</div></div><div class="card-actions">${price}${action}${it.sauce?`<div class="sauce-note">اختر الصوص</div>`:""}</div></article>`;
+}
+function renderMenu(){
+  $("menu").innerHTML=MENU.map(s=>`<section id="sec-${s.id}"><div class="sec-title"><h2>${s.name}</h2><div class="rule"></div></div>${s.note?`<p class="sec-note">${s.note}</p>`:""}<div class="grid">${s.items.map(cardHTML).join("")}</div></section>`).join("");
+  bindAdds(); updateCartBar();
+}
+function bindAdds(){
+  document.querySelectorAll("[data-add]").forEach(b=>b.onclick=()=>addItem(b.dataset.add));
+  document.querySelectorAll("[data-dec]").forEach(b=>b.onclick=()=>decItem(b.dataset.dec));
+}
+let pendingItem=null,pendingSauce=null;
+function addItem(n){
+  const it=ALL[n];
+  if(it.sauce){pendingItem=n;openSauce(it.sauce);return}
+  cart[keyOf(n)]=(cart[keyOf(n)]||0)+1;saveCart();renderMenu();toast("أُضيف: "+n);
+}
+function decItem(n){
+  const keys=Object.keys(cart).filter(k=>k===n||k.startsWith(n+"|"));
+  if(!keys.length)return;
+  const k=keys[keys.length-1];cart[k]--;if(cart[k]<=0)delete cart[k];
+  saveCart();renderMenu();
+}
+function openSauce(kind){
+  const list=kind==="bags"?SAUCES_BAGS:SAUCES_TAJIN;pendingSauce=list[0];
+  $("sauceTitle").textContent="اختر صوص: "+pendingItem;
+  $("sauceList").innerHTML=list.map((s,i)=>`<button data-sauce="${s}" class="${i===0?"sel":""}">${s}</button>`).join("");
+  document.querySelectorAll("[data-sauce]").forEach(b=>b.onclick=()=>{pendingSauce=b.dataset.sauce;document.querySelectorAll("[data-sauce]").forEach(x=>x.classList.toggle("sel",x===b))});
+  $("sauceOverlay").classList.add("open");
+}
+$("sauceConfirm").onclick=()=>{
+  const k=keyOf(pendingItem,pendingSauce);cart[k]=(cart[k]||0)+1;saveCart();
+  $("sauceOverlay").classList.remove("open");renderMenu();toast("أُضيف: "+pendingItem+" ("+pendingSauce+")");
+};
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>$(b.dataset.close).classList.remove("open"));
+document.querySelectorAll(".overlay").forEach(o=>o.addEventListener("click",e=>{if(e.target===o)o.classList.remove("open")}));
+
+function cartTotals(){
+  let total=0,count=0,hasToday=false;
+  Object.entries(cart).forEach(([k,q])=>{const it=ALL[k.split("|")[0]];count+=q;if(it.p===null)hasToday=true;else total+=it.p*q});
+  return{total,count,hasToday};
+}
+function updateCartBar(){
+  const{total,count,hasToday}=cartTotals();
+  $("cartbar").style.display=count?"block":"none";
+  $("openCart").textContent=`عرض السلة (${count}) — ${total} ريال${hasToday?" + سعر اليوم":""}`;
+}
+function renderCart(){
+  const keys=Object.keys(cart);
+  if(!keys.length){$("cartItems").innerHTML=`<div class="empty">السلة فارغة — اختر أصنافك من المنيو 🥤</div>`;$("cartTotal").textContent="0 ريال";return}
+  $("cartItems").innerHTML=keys.map(k=>{
+    const[name,sauce]=k.split("|");const it=ALL[name];const q=cart[k];
+    const line=it.p===null?"سعر اليوم":money(it.p*q);
+    return `<div class="citem"><div><b>${name}</b> × ${q}${sauce?`<div class="sub">الصوص: ${sauce}</div>`:""}<div class="sub">${it.p===null?"يُؤكَّد السعر عند الطلب":it.p+" ريال للقطعة"}</div></div><div style="text-align:left"><b>${line}</b><div class="qty" style="margin-top:6px"><button data-cdec="${k}">−</button><button data-cadd="${k}">+</button></div></div></div>`;
+  }).join("");
+  document.querySelectorAll("[data-cadd]").forEach(b=>b.onclick=()=>{cart[b.dataset.cadd]++;saveCart();renderCart();renderMenu()});
+  document.querySelectorAll("[data-cdec]").forEach(b=>b.onclick=()=>{const k=b.dataset.cdec;cart[k]--;if(cart[k]<=0)delete cart[k];saveCart();renderCart();renderMenu()});
+  const{total,hasToday}=cartTotals();
+  $("cartTotal").textContent=total+" ريال"+(hasToday?" + سعر اليوم":"");
+}
+$("openCart").onclick=()=>{renderCart();$("cartOverlay").classList.add("open")};
+document.querySelectorAll('input[name="otype"]').forEach(r=>r.onchange=()=>{
+  const d=r.value==="توصيل";$("addressField").style.display=d?"block":"none";$("deliveryFeeNote").style.display=d?"block":"none";
+  $("lblDelivery").classList.toggle("sel",d);$("lblPickup").classList.toggle("sel",!d);
+});
+$("sendOrder").onclick=()=>{
+  const keys=Object.keys(cart);
+  if(!keys.length){toast("السلة فارغة");return}
+  const name=$("custName").value.trim(),phone=$("custPhone").value.trim();
+  const type=document.querySelector('input[name="otype"]:checked').value;
+  const addr=$("custAddr").value.trim(),notes=$("custNotes").value.trim();
+  if(type==="توصيل"&&!addr){toast("يرجى كتابة أو إرسال موقعك بالتفصيل لتوصيل الطلب.");$("custAddr").focus();return}
+  const{total,hasToday}=cartTotals();
+  let msg="السلام عليكم، طلب جديد من موقع نبض الطبيعة 🥤\n\n";
+  keys.forEach(k=>{const[n,sauce]=k.split("|");const it=ALL[n];msg+=`• ${n}${sauce?" ("+sauce+")":""} × ${cart[k]} — ${it.p===null?"سعر اليوم":(it.p*cart[k])+" ريال"}\n`});
+  msg+=`\nالإجمالي: ${total} ريال${hasToday?" + سعر اليوم (يُؤكَّد عند الطلب)":""}`;
+  if(type==="توصيل")msg+="\n🛵 رسوم التوصيل: تُضاف حسب الموقع وتُحسب عند تأكيد الطلب";
+  msg+=`\n\nنوع الطلب: ${type}`;
+  if(name)msg+=`\nالاسم: ${name}`;
+  if(phone)msg+=`\nالجوال: ${phone}`;
+  if(type==="توصيل")msg+=`\n📍 موقع العميل / العنوان: ${addr}`;
+  if(notes)msg+=`\nملاحظات: ${notes}`;
+  try{window.shahinoRecordOrder&&window.shahinoRecordOrder()}catch(e){}
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank");
+};
+$("search").addEventListener("input",e=>{
+  const q=e.target.value.trim();let any=false;
+  document.querySelectorAll(".card").forEach(c=>{
+    const show=!q||c.dataset.name.includes(q)||c.textContent.includes(q);
+    c.style.display=show?"flex":"none";if(show)any=true;
+  });
+  document.querySelectorAll("section[id^='sec-']").forEach(s=>{
+    const vis=[...s.querySelectorAll(".card")].some(c=>c.style.display!=="none");
+    s.style.display=vis?"block":"none";
+  });
+  $("noresult").style.display=any?"none":"block";
+});
+
+let adminEdit=null;
+let adminImgData="";
+function setAdminImg(v){adminImgData=v||"";const pv=$("adminImgPreview");if(adminImgData){pv.src=adminImgData;pv.style.display="block";$("adminImgClear").style.display="inline-block"}else{pv.removeAttribute("src");pv.style.display="none";$("adminImgClear").style.display="none"}}
+$("adminImgUrl").addEventListener("input",e=>setAdminImg(e.target.value.trim()));
+$("adminImgClear").onclick=()=>{$("adminImgUrl").value="";$("adminImgFile").value="";setAdminImg("")};
+$("adminImgFile").addEventListener("change",e=>{
+  const f=e.target.files[0];if(!f)return;
+  const url=URL.createObjectURL(f);const im=new Image();
+  im.onload=()=>{const max=420;const sc=Math.min(1,max/Math.max(im.width,im.height));const cv=document.createElement("canvas");cv.width=Math.round(im.width*sc);cv.height=Math.round(im.height*sc);cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height);URL.revokeObjectURL(url);$("adminImgUrl").value="";setAdminImg(cv.toDataURL("image/jpeg",.72));toast("تم تجهيز الصورة — اضغط حفظ الصنف")};
+  im.onerror=()=>{URL.revokeObjectURL(url);toast("تعذر قراءة الصورة")};
+  im.src=url;
+});
+function saveMenu(){try{localStorage.setItem(MENU_KEY,JSON.stringify(MENU))}catch(e){toast("مساحة الحفظ ممتلئة — جرّب صورة أصغر أو صدّر المنيو");return}saveOffersLocal();rebuildAll();pruneCart();saveCart();renderCats();renderOffers();renderMenu();renderAdmin();try{localStorage.setItem("nabd_pending_publish","1")}catch(e){}if(panelUnlocked)publishOnline(false)}
+function adminCatOptions(){
+  $("adminCat").innerHTML=MENU.map(s=>`<option value="${s.id}">${s.name}</option>`).join("");
+}
+function clearAdminForm(){adminEdit=null;$("adminName").value="";$("adminDesc").value="";$("adminPrice").value="";$("adminCal").value="";$("adminSauce").value="";$("adminToday").checked=false;$("adminHot").checked=false;$("adminImgUrl").value="";$("adminImgFile").value="";setAdminImg("")}
+let offerEditId=null,offerImgData="",offerImgCleared=false;
+function showOfferPreview(src){const pv=$("offerImgPreview");if(src){pv.src=src;pv.style.display="block";$("offerImgClear").style.display="inline-block"}else{pv.removeAttribute("src");pv.style.display="none";$("offerImgClear").style.display="none"}}
+function clearOfferForm(){offerEditId=null;offerImgData="";offerImgCleared=false;$("offerTitle").value="";$("offerDesc").value="";$("offerPrice").value="";$("offerImgFile").value="";showOfferPreview("");$("offerSave").textContent="إضافة عرض"}
+function renderAdminOffers(){const box=$("offerList");if(!box)return;box.innerHTML=OFFERS.length?OFFERS.map(o=>{const img=offerImg(o);return `<div class="offer-row"><div style="display:flex;gap:10px;align-items:center">${img?`<img class="offer-thumb" src="${escOffer(img)}" alt="">`:""}<div><b>${escOffer(o.title)}</b><div style="font-size:13px;color:var(--muted)">${o.price==null?"بدون سعر":Number(o.price)+" ريال"}</div></div></div><div class="admin-actions"><button data-oedit="${escOffer(o.id)}">تعديل</button><button class="danger" data-odel="${escOffer(o.id)}">حذف</button></div></div>`}).join(""):`<div style="font-size:14px;color:var(--muted);margin-top:8px">لا توجد عروض بعد.</div>`;document.querySelectorAll("[data-oedit]").forEach(b=>b.onclick=()=>{const o=OFFERS.find(x=>x.id===b.dataset.oedit);if(!o)return;offerEditId=o.id;offerImgData="";offerImgCleared=false;$("offerTitle").value=o.title;$("offerDesc").value=o.desc||"";$("offerPrice").value=o.price==null?"":o.price;$("offerImgFile").value="";showOfferPreview(offerImg(o));$("offerSave").textContent="حفظ العرض";$("offerTitle").focus()});document.querySelectorAll("[data-odel]").forEach(b=>b.onclick=()=>{const o=OFFERS.find(x=>x.id===b.dataset.odel);if(!o||!confirm("حذف عرض: "+o.title+"؟"))return;if(o.imgKey)delete OFFER_IMAGES[o.imgKey];OFFERS=OFFERS.filter(x=>x.id!==o.id);clearOfferForm();saveMenu();toast("تم حذف العرض")})}
+$("offerImgClear").onclick=()=>{$("offerImgFile").value="";offerImgData="";offerImgCleared=true;showOfferPreview("")};
+$("offerImgFile").addEventListener("change",e=>{const f=e.target.files[0];if(!f)return;const url=URL.createObjectURL(f);const im=new Image();im.onload=()=>{const max=760;const sc=Math.min(1,max/Math.max(im.width,im.height));const cv=document.createElement("canvas");cv.width=Math.round(im.width*sc);cv.height=Math.round(im.height*sc);cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height);URL.revokeObjectURL(url);offerImgData=cv.toDataURL("image/jpeg",.8);offerImgCleared=false;showOfferPreview(offerImgData)};im.onerror=()=>{URL.revokeObjectURL(url);toast("تعذر قراءة الصورة")};im.src=url});
+$("offerNew").onclick=()=>clearOfferForm();
+$("offerSave").onclick=()=>{const title=$("offerTitle").value.trim();if(!title){toast("اكتب عنوان العرض");return}const pv=$("offerPrice").value.trim();const price=pv===""?null:Number(pv);if(pv!==""&&(!isFinite(price)||price<0)){toast("سعر العرض غير صحيح");return}const id=offerEditId||("offer-"+Date.now().toString(36));const old=OFFERS.find(x=>x.id===id);let imgKey=old?old.imgKey||"":"",imgUrl=old?old.imgUrl||"":"";if(offerImgData){imgKey=offerImgKey(id);OFFER_IMAGES[imgKey]=offerImgData;imgUrl=""}else if(offerImgCleared){if(imgKey)delete OFFER_IMAGES[imgKey];imgKey="";imgUrl=""}const o={id,title,desc:$("offerDesc").value.trim(),price,imgKey,imgUrl};if(old)OFFERS=OFFERS.map(x=>x.id===id?o:x);else OFFERS.unshift(o);clearOfferForm();saveMenu();toast("تم حفظ العرض")};
+function renderAdmin(){
+  adminCatOptions();renderAdminOffers();
+  $("adminList").innerHTML=MENU.map(s=>`<div><b style="color:var(--gold2)">${s.name}</b><div class="admin-grid" style="margin-top:8px">${s.items.map((it,i)=>`<div class="admin-row"><div>${it.img?`<img class="admin-thumb" src="${it.img}" alt="">`:""}<b>${it.n}</b><small>${it.p===null?"سعر اليوم":it.p+" ريال"}${it.c?" — "+it.c+" سعرة":""}</small></div><div class="admin-actions"><button data-aedit="${s.id}:${i}">تعديل</button><button class="danger" data-adel="${s.id}:${i}">حذف</button></div></div>`).join("")}</div></div>`).join("");
+  document.querySelectorAll("[data-aedit]").forEach(b=>b.onclick=()=>{
+    const[cid,idx]=b.dataset.aedit.split(":");const s=MENU.find(x=>x.id===cid);const it=s.items[+idx];adminEdit={cid,idx:+idx};
+    $("adminCat").value=cid;$("adminName").value=it.n;$("adminImgUrl").value=(it.img&&it.img.startsWith("http"))?it.img:"";setAdminImg(it.img||"");$("adminDesc").value=it.d||"";$("adminPrice").value=it.p===null?"":it.p;$("adminCal").value=it.c||"";$("adminSauce").value=it.sauce||"";$("adminToday").checked=it.p===null;$("adminHot").checked=!!it.hot;
+    $("adminName").focus();
+  });
+  document.querySelectorAll("[data-adel]").forEach(b=>b.onclick=()=>{
+    const[cid,idx]=b.dataset.adel.split(":");const s=MENU.find(x=>x.id===cid);const it=s.items[+idx];
+    if(!confirm("حذف صنف: "+it.n+"؟"))return;
+    s.items.splice(+idx,1);clearAdminForm();saveMenu();toast("تم حذف الصنف");
+  });
+}
+$("openAdmin").onclick=()=>{$("adminOverlay").classList.add("open")};
+$("adminLoginBtn").onclick=async()=>{
+  if(!await verifyPin($("adminPin").value)){toast("رمز الدخول غير صحيح");return}
+  panelUnlocked=true;
+  $("adminLogin").style.display="none";$("adminPanel").style.display="block";renderAdmin();updateAdminAuthUI();
+  ensureAnon().then(()=>{let pend=false;try{pend=localStorage.getItem("nabd_pending_publish")==="1"}catch(e){}if(pend)publishOnline(false)});
+};
+$("adminNew").onclick=clearAdminForm;
+$("adminPublish").onclick=()=>{publishOnline(false)};
+$("adminSave").onclick=()=>{
+  const cid=$("adminCat").value;const s=MENU.find(x=>x.id===cid);if(!s)return;
+  const name=$("adminName").value.trim();if(!name){toast("اكتب اسم الصنف");$("adminName").focus();return}
+  const today=$("adminToday").checked;
+  const price=today?null:Number($("adminPrice").value);
+  if(!today&&(!price||price<=0)){toast("اكتب سعرًا صحيحًا أو اختر سعر اليوم");$("adminPrice").focus();return}
+  const item={n:name,d:$("adminDesc").value.trim(),p:price,c:$("adminCal").value?Number($("adminCal").value):null};
+  if($("adminSauce").value)item.sauce=$("adminSauce").value;
+  if($("adminHot").checked)item.hot=1;
+  if(adminImgData)item.img=adminImgData;
+  const dup=MENU.some(sec=>sec.items.some((it,i)=>it.n===name&&!(adminEdit&&adminEdit.cid===sec.id&&adminEdit.idx===i)));
+  if(dup){toast("يوجد صنف بنفس الاسم");return}
+  if(adminEdit&&adminEdit.cid===cid){s.items[adminEdit.idx]=item}
+  else{if(adminEdit){const old=MENU.find(x=>x.id===adminEdit.cid);old.items.splice(adminEdit.idx,1)}s.items.push(item)}clearAdminForm();saveMenu();toast("تم حفظ الصنف");
+};
+$("adminReset").onclick=()=>{if(!confirm("استرجاع المنيو الأصلي وحذف التعديلات؟"))return;localStorage.removeItem(MENU_KEY);MENU=loadMenu();clearAdminForm();saveMenu();toast("تم استرجاع المنيو الأصلي")};
+$("adminExport").onclick=()=>{
+  const blob=new Blob([JSON.stringify(MENU,null,2)],{type:"application/json"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="nabd-menu.json";a.click();URL.revokeObjectURL(a.href);
+};
+$("adminImport").addEventListener("change",e=>{
+  const f=e.target.files[0];if(!f)return;
+  f.text().then(t=>{const data=JSON.parse(t);if(!validMenu(data))throw new Error("bad");MENU=data;clearAdminForm();saveMenu();toast("تم استيراد المنيو")}).catch(()=>toast("ملف المنيو غير صالح"));
+});
+let deferredInstall=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredInstall=e;$("installBtn").style.display="inline-block"});
+$("installBtn").onclick=async()=>{if(deferredInstall){deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null;$("installBtn").style.display="none"}};
+if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{})}
+renderCats();renderOffers();renderMenu();loadOnline();
+</script>
+<script>
+/* showcase helpers: header, mobile nav, preview/gallery add, tile photos */
+(function(){
+  var header=document.getElementById('siteHeader');
+  function onScroll(){if(header)header.classList.toggle('scrolled',window.scrollY>10)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var mn=document.getElementById('mobileNav');
+  var tg=document.getElementById('navToggle');
+  if(tg&&mn)tg.onclick=function(){mn.classList.add('open')};
+  var cl=document.getElementById('mobileNavClose');
+  if(cl&&mn)cl.onclick=function(){mn.classList.remove('open')};
+  if(mn)mn.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mn.classList.remove('open')})});
+  document.addEventListener('click',function(e){
+    var b=e.target.closest?e.target.closest('[data-pv-add]'):null;
+    if(b&&typeof addItem==='function'){addItem(b.getAttribute('data-pv-add'))}
+  });
+  var links=document.querySelectorAll('#mainNav a');
+  var secs=['top','menuSec','about','branches','contact'].map(function(id){return document.getElementById(id)}).filter(Boolean);
+  function spy(){
+    var y=window.scrollY+90,cur='top';
+    secs.forEach(function(s){if(s.offsetTop<=y)cur=s.id});
+    links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+cur)});
+  }
+  window.addEventListener('scroll',spy,{passive:true});spy();
+  function syncTiles(){
+    try{
+      var menu=window.nabdGetMenu?window.nabdGetMenu():[];
+      var map={};
+      menu.forEach(function(s){s.items.forEach(function(it){if(it.img)map[it.n]=it.img})});
+      document.querySelectorAll('[data-tile]').forEach(function(el){
+        var img=map[el.getAttribute('data-tile')];
+        if(img&&!el.getAttribute('data-hasimg')){
+          el.setAttribute('data-hasimg','1');
+          el.classList.add('hasimg');
+          var im=el.querySelector('img.tile-img');
+          if(im){im.src=img;im.style.display='block'}
+        }
+      });
+    }catch(e){}
+  }
+  syncTiles();
+  var n=0;var iv=setInterval(function(){syncTiles();if(++n>=10)clearInterval(iv)},3000);
+})();
+</script>
+
+<!-- shahino-visitor-order-counters -->
+
+<script>(function(){if(location.protocol.indexOf('http')!==0)return;var K='shahino-vc-nabd',ordersKey='shahino-apps-2026-nabd-orders',c=false;function setNum(id,v){var el=document.getElementById(id);if(el)el.textContent=Number(v||0).toLocaleString('en-US')}try{c=localStorage.getItem(K)==='1'}catch(e){}fetch('https://countapi.mileshilliard.com/api/v1/'+(c?'get':'hit')+'/shahino-apps-2026-nabd').then(function(r){return r.json()}).then(function(d){if(d&&typeof d.value==='number'){setNum('admin-vc-num',d.value);try{localStorage.setItem(K,'1')}catch(e){}}}).catch(function(){});function refreshOrders(){fetch('https://countapi.mileshilliard.com/api/v1/get/'+ordersKey).then(function(r){return r.json()}).then(function(d){if(d&&typeof d.value==='number')setNum('admin-oc-num',d.value)}).catch(function(){})}refreshOrders();setInterval(refreshOrders,5000);var orderBusy=false;window.shahinoRecordOrder=function(){if(orderBusy)return;orderBusy=true;fetch('https://countapi.mileshilliard.com/api/v1/hit/'+ordersKey,{keepalive:true}).then(function(r){return r.json()}).then(function(d){if(d&&typeof d.value==='number')setNum('admin-oc-num',d.value)}).catch(function(){}).finally(function(){setTimeout(function(){orderBusy=false},3000)})};})();</script>
+<nav class="appbar" style="background:#072e13!important"><a href="#top" class="on"><span class="ic">⌂</span>الرئيسية</a><a href="#menu"><span class="ic">☰</span>المنيو</a><button onclick="document.getElementById('openCart').click()"><span class="ic">🛒</span>السلة</button><a href="https://wa.me/966554812523" target="_blank" rel="noopener"><span class="ic">✆</span>اطلب</a></nav>
+</body>
+</html>
