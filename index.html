@@ -86,7 +86,7 @@ footer .phone{font-size:20px;color:var(--gold2);font-weight:800;direction:ltr;di
 .form{display:grid;gap:10px;margin-top:6px}
 .form input,.form textarea,.form select{width:100%;padding:11px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:#123;font-size:14.5px;font-family:inherit}
 .flabel{display:block;font-size:13px;font-weight:800;color:var(--gold2)}
-.pickup-note{background:rgba(245,168,0,.16);border:1px solid var(--line);color:var(--gold2);border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:800;line-height:1.7}
+.delivery-note{background:rgba(245,168,0,.16);border:1px solid var(--line);color:var(--gold2);border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:800;line-height:1.7}
 .radio{display:flex;gap:8px}
 .radio label{flex:1;text-align:center;border:1.5px solid var(--line);border-radius:12px;padding:10px;cursor:pointer;font-size:14px}
 .radio input{display:none}
@@ -288,7 +288,7 @@ footer .phone{font-size:20px;color:var(--gold2);font-weight:800;direction:ltr;di
     <p class="br-sub">زورونا أو اطلبوا عبر واتساب</p>
     <div class="branch-card">
       <h3>📍 حي الفهد - شارع الحسن بن علي بن أبي طالب - خلف فندق بارك إن</h3>
-      <p>عصائر نبض الطبيعة — اختياركم الأفضل للعصائر الطبيعية<br>الأسعار بالريال السعودي — الطلب استلام من الفرع<br>استعداد تام للحفلات والمناسبات</p>
+      <p>عصائر نبض الطبيعة — اختياركم الأفضل للعصائر الطبيعية<br>الأسعار بالريال السعودي — رسوم التوصيل تُحسب حسب الموقع عند تأكيد الطلب<br>استعداد تام للحفلات والمناسبات</p>
       <div class="bc-btns">
         <a class="btn btn-gold" href="https://wa.me/966554812523?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%B9%D8%B5%D8%A7%D8%A6%D8%B1%20%D9%86%D8%A8%D8%B6%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D8%A9" target="_blank" rel="noopener">اطلب واتساب</a>
         <a class="btn btn-ghost" href="tel:+966554812523">اتصال بالمحل</a>
@@ -326,7 +326,7 @@ footer .phone{font-size:20px;color:var(--gold2);font-weight:800;direction:ltr;di
       <a href="#contact">اتصل بنا</a>
     </nav>
     <div><a class="phone" href="tel:+966554812523">0554 812 523</a></div>
-    <div class="f-note">عصائر نبض الطبيعة — اختياركم الأفضل للعصائر الطبيعية<br>حي الفهد - شارع الحسن بن علي بن أبي طالب - خلف فندق بارك إن<br>الأسعار بالريال السعودي — الطلب استلام من الفرع</div>
+    <div class="f-note">عصائر نبض الطبيعة — اختياركم الأفضل للعصائر الطبيعية<br>حي الفهد - شارع الحسن بن علي بن أبي طالب - خلف فندق بارك إن<br>الأسعار بالريال السعودي — رسوم التوصيل تُحسب حسب الموقع عند تأكيد الطلب</div>
     <div class="f-btns">
       <a class="btn btn-gold" href="https://wa.me/966554812523?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%B9%D8%B5%D8%A7%D8%A6%D8%B1%20%D9%86%D8%A8%D8%B6%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D8%A9" target="_blank" rel="noopener">اطلب واتساب</a>
       <a class="btn btn-ghost" href="tel:+966554812523">اتصال بالمحل</a>
@@ -359,7 +359,15 @@ footer .phone{font-size:20px;color:var(--gold2);font-weight:800;direction:ltr;di
     <div class="form">
       <input id="custName" placeholder="الاسم">
       <input id="custPhone" inputmode="tel" placeholder="رقم الجوال">
-      <div class="pickup-note">🏪 نوع الطلب: استلام من الفرع — حي الفهد - شارع الحسن بن علي بن أبي طالب - خلف فندق بارك إن</div>
+      <div class="radio">
+        <label id="lblDelivery" class="sel"><input type="radio" name="otype" value="توصيل" checked>🛵 توصيل للموقع</label>
+        <label id="lblPickup"><input type="radio" name="otype" value="استلام من الفرع">🏪 استلام من الفرع</label>
+      </div>
+      <div id="addressField">
+        <label class="flabel" for="custAddr">📍 موقع العميل / تفاصيل العنوان بالتفصيل أو رابط الموقع</label>
+        <textarea id="custAddr" rows="2" placeholder="اكتب الحي، الشارع، رقم المبنى، أو الصق رابط موقعك من خرائط جوجل هنا..."></textarea>
+      </div>
+      <div class="delivery-note" id="deliveryFeeNote">🛵 في حالة التوصيل تُضاف رسوم التوصيل حسب الموقع وتُحسب عند تأكيد الطلب</div>
       <textarea id="custNotes" rows="2" placeholder="ملاحظات على الطلب (اختياري)"></textarea>
     </div>
     <div style="display:flex;gap:10px;margin-top:14px">
@@ -616,18 +624,26 @@ function renderCart(){
   $("cartTotal").textContent=total+" ريال"+(hasToday?" + سعر اليوم":"");
 }
 $("openCart").onclick=()=>{renderCart();$("cartOverlay").classList.add("open")};
+document.querySelectorAll('input[name="otype"]').forEach(r=>r.onchange=()=>{
+  const d=r.value==="توصيل";$("addressField").style.display=d?"block":"none";$("deliveryFeeNote").style.display=d?"block":"none";
+  $("lblDelivery").classList.toggle("sel",d);$("lblPickup").classList.toggle("sel",!d);
+});
 $("sendOrder").onclick=()=>{
   const keys=Object.keys(cart);
   if(!keys.length){toast("السلة فارغة");return}
   const name=$("custName").value.trim(),phone=$("custPhone").value.trim();
-  const notes=$("custNotes").value.trim();
+  const type=document.querySelector('input[name="otype"]:checked').value;
+  const addr=$("custAddr").value.trim(),notes=$("custNotes").value.trim();
+  if(type==="توصيل"&&!addr){toast("يرجى كتابة أو إرسال موقعك بالتفصيل لتوصيل الطلب.");$("custAddr").focus();return}
   const{total,hasToday}=cartTotals();
   let msg="السلام عليكم، طلب جديد من موقع نبض الطبيعة 🥤\n\n";
   keys.forEach(k=>{const[n,sauce]=k.split("|");const it=ALL[n];msg+=`• ${n}${sauce?" ("+sauce+")":""} × ${cart[k]} — ${it.p===null?"سعر اليوم":(it.p*cart[k])+" ريال"}\n`});
   msg+=`\nالإجمالي: ${total} ريال${hasToday?" + سعر اليوم (يُؤكَّد عند الطلب)":""}`;
-  msg+="\n\nنوع الطلب: استلام من الفرع";
+  if(type==="توصيل")msg+="\n🛵 رسوم التوصيل: تُضاف حسب الموقع وتُحسب عند تأكيد الطلب";
+  msg+=`\n\nنوع الطلب: ${type}`;
   if(name)msg+=`\nالاسم: ${name}`;
   if(phone)msg+=`\nالجوال: ${phone}`;
+  if(type==="توصيل")msg+=`\n📍 موقع العميل / العنوان: ${addr}`;
   if(notes)msg+=`\nملاحظات: ${notes}`;
   try{window.shahinoRecordOrder&&window.shahinoRecordOrder()}catch(e){}
   window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank");
